@@ -5,6 +5,9 @@ ESLint, Prettier and CI on GitHub Actions.
 
 ![CI](https://github.com/katpierog/nextjs-starter/actions/workflows/ci.yml/badge.svg)
 
+## Demo
+Live demo: _TODO_
+
 ## Stack
 
 Next.js (App Router), TypeScript, Tailwind CSS, ESLint, Prettier
